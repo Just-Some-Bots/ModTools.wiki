@@ -1,5 +1,18 @@
 # RH1-N0 Documentation
 
+##General Notes
+- Do not include actual \< \> signs in your commands
+- if there are quotes around an argument, make sure to include them or it'll only take the first word
+- All reasons are optional
+- When registering, the bot saves your place so you can take your time!
+- Also, using !skip in registration will cause it to skip that current option. 
+- Do not use the `alertrhino` command unless 100% necessary
+- The bot needs all the permissions. Failure to do so will result in errors being printed in chat.
+- If there is a catastrophic error and the bot needs to be restarted, a message to all servers detailing this will be sent to the general channels
+- Failure to follow the instructions written here **WILL** result in the bot behaving in unintended way and possibly doing unwanted things
+
+That being said, if you have anything to report or want to suggest features, [be sure to pop on by to my Discord server!](https://discord.gg/0iqN3da4zqp39UFP)
+
 ## Commands
 
 **!!joinserver [Server Link]**
