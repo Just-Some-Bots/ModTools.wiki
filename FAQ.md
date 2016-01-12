@@ -1,6 +1,6 @@
 #FAQ
 
--Q: Tokens?
+- Q: Tokens?
 
 Tokens are the number of messages a user can send in a time period. Its like having quarters in an arcade. The reset period is how long it'll take till the tokens reset back to their max amount.
 
@@ -9,10 +9,10 @@ For regular filtering, the reset time is only bumped to the max if the user exce
 
 If that didn't help I can do more explanation on the actual discord! :D
 
--Q: Can I really just invite it my server and set it up and it'll work?
+- Q: Can I really just invite it my server and set it up and it'll work?
 
  YES!!!
 
--Q: What language is it coded it?
+- Q: What language is it coded it?
 
 Python! I host the source code in the dev branch of this repo though I'm not officially supporting it in any way so don't come to me for help if you don't understand what's going on or how to set it up correctly!
