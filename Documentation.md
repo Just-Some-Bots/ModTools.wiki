@@ -35,7 +35,8 @@ That being said, if you have anything to report or want to suggest features, [be
 
 **!!register**
 
-    If the user who starts the registration has the `AutoManager` role, start the registration process.
+    If the user who starts the registration has the `AutoManager` role, 
+    start the registration process.
 
 **!!mute @UserName \<time\> "\<reason\>"**
 
@@ -80,7 +81,8 @@ That being said, if you have anything to report or want to suggest features, [be
 
 **!!whitelist @UserName *OR* "\<role name\>" "\<reason\>"**
 
-    Removes the user or role from the whitelist so they're no longer ignored by the filters.
+    Removes the user or role from the whitelist so they're no longer 
+    ignored by the filters.
 
 **!!unban @UserName "\<reason\>"**
 
@@ -101,8 +103,8 @@ That being said, if you have anything to report or want to suggest features, [be
 
 **!!setlongtimemember \<time\> "\<reason\>"**
 
-    Sets what the time in hours will be until a user is considered a 'long time memeber' of the server
-    and be subjected to less strict filtering.
+    Sets what the time in hours will be until a user is considered a 'long time memeber' 
+    of the server and be subjected to less strict filtering.
 
 **!!setmodlogid \<new channel ID\> "\<reason\>"**
 
