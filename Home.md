@@ -26,7 +26,7 @@
 
     Removes the role defined from the user
 
-**!!purge <# to purge> @UserName "<reason>"**
+**!!purge <# to purge> @UserName "\<reason\>"**
 
     Removes all messages from chat unless a user is specified;
     then remove all messages by the user.
