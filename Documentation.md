@@ -116,7 +116,8 @@ That being said, if you have anything to report or want to suggest features, [be
 
 **!!alertrhino "\<message\>"**
 
-    Used to send a message to SexualRhinoceros if the bot isn't working for one reason or another!
+    Used to send a message to SexualRhinoceros if the bot isn't working for one 
+    reason or another!
 
 **!!ping**
 
