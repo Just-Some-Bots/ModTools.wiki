@@ -1,4 +1,4 @@
-# RHI-N0 Documentation
+# RH1-N0 Documentation
 
 ## Commands
 
