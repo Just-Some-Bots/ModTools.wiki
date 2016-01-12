@@ -133,4 +133,6 @@ That being said, if you have anything to report or want to suggest features, [be
 
 ##Sounds cool, why should I trust you though?
 
-Funny you should ask! I currently am a moderator on the /r/wow, Heroes of the Storm, and Game Detectives (formerly Steam Sale Detectives) Discord servers a lot with the creator of the ever so popular [Music Bot](https://github.com/SexualRhinoceros/MusicBot/tree/develop)! I decided my next project should be something that is heavily needed by me and many others and can be easily deployed from server to server! This bot is running on each and every one of the servers that I moderate on and then a few more and has gone under intense scrutiny to see if it truly does run well and it passed each test with flying colors! Try the bot out on your server and see what the fuss is all about!
+Funny you should ask! I currently am a moderator on the /r/wow, Heroes of the Storm, and Game Detectives (formerly Steam Sale Detectives) Discord servers a lot with the creator of the ever so popular [Music Bot](https://github.com/SexualRhinoceros/MusicBot/tree/develop)! 
+
+I decided my next project should be something that is heavily needed by me and many others and can be easily deployed from server to server! This bot is running on each and every one of the servers that I moderate on and then a few more and has gone under intense scrutiny to see if it truly does run well and it passed each test with flying colors! Try the bot out on your server and see what the fuss is all about!
