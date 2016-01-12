@@ -1,4 +1,5 @@
 # RH1-N0 Documentation
+Welcome! In order to get the bot in your server, you'll need to invite it from a server its already in! I recommend checking out my [Bot Help Server](https://discord.gg/0iqN3da4zqp39UFP) as he'll always be there ;D
 
 ##What is this?
 This is a multi server and multi purpose automatic moderation bot that will help you keep a clean chat whether you're on desktop or mobile, at home watching chat or you're out and about! The bot is smart enough to prevent spam without hindering normal discussion and also allowing the filtering of words from the chat, keeping things SFW and link spam free. 
@@ -7,11 +8,11 @@ More specifically, the bot will check a user's join date and determine the type 
 
 ##What isn't this? (yet)
 
--It is not a tool to create custom commands of a server by server basis, though that is planned and will hopefully be implemented in the coming days to weeks.
--It will not make your bed for you
--It will not talk to your girlfriend for you
--It (unfortunately) will not make food for you
--It is not a catch all end all for spammers and trolls. I try my best to stay ahead but someone will always be able to get past filters
+- It is not a tool to create custom commands of a server by server basis, though that is planned and will hopefully be implemented in the coming days to weeks.
+- It will not make your bed for you
+- It will not talk to your girlfriend for you
+- It (unfortunately) will not make food for you
+- It is not a catch all end all for spammers and trolls. I try my best to stay ahead but someone will always be able to get past filters
 
 ##General Notes
 - Do not include actual \< \> signs in your commands
