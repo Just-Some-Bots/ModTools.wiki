@@ -129,7 +129,8 @@ That being said, if you have anything to report or want to suggest features, [be
 
 **!!remignore \<channel ID\> "\<reason\>"**
 
-    Removes the channel ID from the list of ignored channels when outputting to the server log
+    Removes the channel ID from the list of ignored channels when outputting to the 
+    server log
 
 **!!id**
 
