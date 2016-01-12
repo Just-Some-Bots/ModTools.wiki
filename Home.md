@@ -1,5 +1,18 @@
 # RH1-N0 Documentation
 
+##What is this?
+This is a multi server and multi purpose automatic moderation bot that will help you keep a clean chat whether you're on desktop or mobile, at home watching chat or you're out and about! The bot is smart enough to prevent spam without hindering normal discussion and also allowing the filtering of words from the chat, keeping things SFW and link spam free. 
+
+More specifically, the bot will check a user's join date and determine the type of rate limiting it needs to take based off that. If a user is new, it'll be much more strict with its filtering until they've been on the server for the server defined time. Oh, did I forget to mention each server can set up its own specific rules for the bot to enforce, tailoring it to the needs of the server? Slipped my mind. In total, the bot currently offers 16 different options for customization. It also touts a server log which will merge all chats into one and log all people who have joined or left a server, all messages, edits, deletes, everything, and a mod log which will keep track of every action taken by it for total transparency!
+
+##What isn't this? (yet)
+
+-It is not a tool to create custom commands of a server by server basis, though that is planned and will hopefully be implemented in the coming days to weeks.
+-It will not make your bed for you
+-It will not talk to your girlfriend for you
+-It (unfortunately) will not make food for you
+-It is not a catch all end all for spammers and trolls. I try my best to stay ahead but someone will always be able to get past filters
+
 ##General Notes
 - Do not include actual \< \> signs in your commands
 - if there are quotes around an argument, make sure to include them or it'll only take the first word
@@ -117,3 +130,7 @@ That being said, if you have anything to report or want to suggest features, [be
 **!!id**
 
     Tells the user their id.
+
+##Sounds cool, why should I trust you though?
+
+Funny you should ask! I currently am a moderator on the /r/wow, Heroes of the Storm, and Game Detectives (formerly Steam Sale Detectives) Discord servers a lot with the creator of the ever so popular [Music Bot](https://github.com/SexualRhinoceros/MusicBot/tree/develop)! I decided my next project should be something that is heavily needed by me and many others and can be easily deployed from server to server! This bot is running on each and every one of the servers that I moderate on and then a few more and has gone under intense scrutiny to see if it truly does run well and it passed each test with flying colors! Try the bot out on your server and see what the fuss is all about!
