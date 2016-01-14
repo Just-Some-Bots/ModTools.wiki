@@ -4,7 +4,7 @@ Welcome! In order to get the bot in your server, you'll either need to head [**H
 I recommend checking out my [Bot Help Server](https://discord.gg/0iqN3da4zqp39UFP) as he'll always be there ;D
 
 ##What is this?
-This is a multi server and multi purpose automatic moderation bot that will help you keep a clean chat whether you're on desktop or mobile, at home watching chat or you're out and about! The bot is smart enough to prevent spam without hindering normal discussion and also allowing the filtering of words from the chat, keeping things SFW and link spam free. 
+This is a multi server and multi purpose automatic moderation bot that will help you keep a clean chat whether you're on desktop or mobile, at home watching chat or out and about! The bot is smart enough to prevent spam without hindering normal discussion and also allowing the filtering of words from the chat, keeping things SFW and link spam free. 
 
 More specifically, the bot will check a user's join date and determine the type of rate limiting it needs to take based off that. If a user is new, it'll be much more strict with its filtering until they've been on the server for the server defined time. Oh, did I forget to mention each server can set up its own specific rules for the bot to enforce, tailoring it to the needs of the server? Slipped my mind. In total, the bot currently offers 16 different options for customization. It also touts a server log which will merge all chats into one and log all people who have joined or left a server, all messages, edits, deletes, everything, and a mod log which will keep track of every action taken by it for total transparency!
 
