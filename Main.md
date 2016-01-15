@@ -38,7 +38,7 @@ That being said, if you have anything to report or want to suggest features, [be
 
 **!!register**
 
-    If the user who starts the registration has the `AutoManager` role, 
+    If the user who starts the registration has the `AutoModManager` role, 
     start the registration process.
 
 **!!mute @UserName \<time\> "\<reason\>"**
