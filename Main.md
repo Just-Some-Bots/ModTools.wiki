@@ -32,7 +32,7 @@ That being said, if you have anything to report or want to suggest features, [be
 
 ## Commands
 
-**PREFACE:** The characters:`< > [ ]` are PLACEHOLDERS. **DO NOT** use them when issuing commands! The Quotes, however are **NOT** placeholders.
+**PREFACE:** The characters:`< > [ ]` are **PLACEHOLDERS**. **DO NOT** use them when issuing commands! The quotes, however are **NOT** placeholders.
 
 **!!joinserver [Server Link]**
 
