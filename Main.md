@@ -43,6 +43,11 @@ That being said, if you have anything to report or want to suggest features, [be
     If the user who starts the registration has the `AutoModManager` role, 
     start the registration process.
 
+**!!info**
+
+    Sends a whole buncha info pertaining to the bot to the chat! Includes info like
+    links to my github, my name, and the version number
+
 **!!mute @UserName \<time\> "\<reason\>"**
 
     Mute the user indefinitley unless given a time, then only mute till the time is up
