@@ -32,6 +32,8 @@ That being said, if you have anything to report or want to suggest features, [be
 
 ## Commands
 
+**PREFACE:** The characters:`< > [ ]` are PLACEHOLDERS. **DO NOT** use them when issuing commands! The Quotes, however are **NOT** placeholders.
+
 **!!joinserver [Server Link]**
 
     Asks the bot to join a server. [todo: add info about if it breaks or whatever]
@@ -74,6 +76,10 @@ That being said, if you have anything to report or want to suggest features, [be
 
     Adds the user or role to the whitelist so they're ignored by the filters.
 
+**!!modlist @UserName *OR* "\<role name\>" "\<reason\>"**
+
+    Adds the user or role to the list of people I allow to use my commands!
+
 **!!blacklist "\<string\>" "\<reason\>"**
 
     Adds the specified word / words (string) to the blacklist!
@@ -82,7 +88,11 @@ That being said, if you have anything to report or want to suggest features, [be
 
     Removes the specified word / words (string) from the blacklist!
 
-**!!whitelist @UserName *OR* "\<role name\>" "\<reason\>"**
+**!!remmodlist @UserName *OR* "\<role name\>" "\<reason\>"**
+
+    Removes the user or role from the list of people I take commands from.
+
+**!!remwhitelist @UserName *OR* "\<role name\>" "\<reason\>"**
 
     Removes the user or role from the whitelist so they're no longer 
     ignored by the filters.
@@ -113,9 +123,18 @@ That being said, if you have anything to report or want to suggest features, [be
 
     Sets the channel ID of the mod log!
 
+**!!togglemodlog "\<reason\>"**
+
+    Changes whether the mod log is to be used or not!
+
 **!!setserverlogid \<new channel ID\> "\<reason\>"**
 
     Sets the channel ID of the server log!
+
+**!!serverinfo**
+
+    Gets all the info for the server the command was called 
+    from and PM it to the person who used the command
 
 **!!alertrhino "\<message\>"**
 
