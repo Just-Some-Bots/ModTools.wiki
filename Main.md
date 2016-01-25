@@ -132,6 +132,14 @@ That being said, if you have anything to report or want to suggest features, [be
 
     Changes whether the mod log is to be used or not!
 
+**!!toggleserverlog "\<reason\>"**
+
+    Changes whether the server log is to be used or not!
+
+**!!toggleantitwitch "\<reason\>"**
+
+    Enables or Disables the removal of Twitch Emotes!
+
 **!!setserverlogid \<new channel ID\> "\<reason\>"**
 
     Sets the channel ID of the server log!
