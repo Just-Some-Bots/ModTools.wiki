@@ -17,11 +17,13 @@ More specifically, the bot will check a user's join date and determine the type 
 - It is not a catch all end all for spammers and trolls. I try my best to stay ahead but someone will always be able to get past filters
 
 ##General Notes
+- All commands using a Username will work with more than one username as well
 - Do not include actual \< \> signs in your commands
 - if there are quotes around an argument, make sure to include them or it'll only take the first word
-- All reasons are optional
+- All "<reason>"s are optional
 - When registering, the bot saves your place so you can take your time!
 - Also, using !skip in registration will cause it to skip that current option. 
+- ALSO, using !restart will restart the registration!
 - Do not use the `alertrhino` command unless 100% necessary
 - The bot needs all the permissions. Failure to do so will result in errors being printed in chat.
 - If there is a catastrophic error and the bot needs to be restarted, a message to all servers detailing this will be sent to the general channels
@@ -36,75 +38,50 @@ That being said, if you have anything to report or want to suggest features, [be
 
 **!!joinserver [Server Link]**
 
-    Asks the bot to join a server. [todo: add info about if it breaks or whatever]
+    Asks the bot to join a server.
 
 **!!register**
 
-    If the user who starts the registration has the `AutoModManager` role, 
-    start the registration process.
+    Starts the registration process only if the person issuing the command has the
+    "Manage Roles" permission
 
 **!!info**
 
     Sends a whole buncha info pertaining to the bot to the chat! Includes info like
     links to my github, my name, and the version number
 
-**!!mute @UserName \<time\> "\<reason\>"**
+**!!mute @UserName [ + | - | add | remove ] \<time\> "\<reason\>"**
 
     Mute the user indefinitley unless given a time, then only mute till the time is up
 
-**!!unmute @UserName "\<reason\>"**
-
-    Unmutes the user defined.
-
-**!!addroles @UserName "\<role name\>" "\<reason\>"**
+**!!role @UserName [ + | - | add | remove ] "\<role name\>" "\<reason\>"**
 
     Assigns the user the roles defined
 
-**!!removerole @UserName "\<role name\>" "\<reason\>"**
-
-    Removes the role defined from the user
-
-**!!purge \<# to purge\> @UserName "\<reason\>"**
-
-    Removes all messages from chat unless a user is specified;
-    then remove all messages by the user.
-
-**!!ban @UserName "\<reason\>"**
+**!!ban [ + | - | add | remove ] @UserName "\<reason\>"**
 
     Bans the user from the server and removes 7 days worth of their messages
+
+**!!whitelist [ + | - | add | remove ] @UserName *OR* "\<role name\>" "\<reason\>"**
+
+    Adds the user or role to the whitelist so they're ignored by the filters.
+
+**!!modlist [ + | - | add | remove ] @UserName *OR* "\<role name\>" "\<reason\>"**
+
+    Adds the user or role to the list of people I allow to use my commands!
+
+**!!blacklist [ + | - | add | remove ] "\<string\>" "\<reason\>"**
+
+    Adds the specified word / words (string) to the blacklist!
 
 **!!kick @Username "\<reason\>"**
 
     Kicks the user from the server.
 
-**!!whitelist @UserName *OR* "\<role name\>" "\<reason\>"**
+**!!purge \<# to purge\> @UserName "\<reason\>"**
 
-    Adds the user or role to the whitelist so they're ignored by the filters.
-
-**!!modlist @UserName *OR* "\<role name\>" "\<reason\>"**
-
-    Adds the user or role to the list of people I allow to use my commands!
-
-**!!blacklist "\<string\>" "\<reason\>"**
-
-    Adds the specified word / words (string) to the blacklist!
-
-**!!remblacklist "\<string\>" "\<reason\>"**
-
-    Removes the specified word / words (string) from the blacklist!
-
-**!!remmodlist @UserName *OR* "\<role name\>" "\<reason\>"**
-
-    Removes the user or role from the list of people I take commands from.
-
-**!!remwhitelist @UserName *OR* "\<role name\>" "\<reason\>"**
-
-    Removes the user or role from the whitelist so they're no longer 
-    ignored by the filters.
-
-**!!unban @UserName "\<reason\>"**
-
-    Unbans a user!
+    Removes all messages from chat unless a user is specified;
+    then remove all messages by the user.
 
 **!!settokens \<number\> "\<reason\>"**
 
@@ -124,25 +101,34 @@ That being said, if you have anything to report or want to suggest features, [be
     Sets what the time in hours will be until a user is considered a 'long time memeber' 
     of the server and be subjected to less strict filtering.
 
-**!!setmodlogid \<new channel ID\> "\<reason\>"**
+**!!modlog [set | + | - | true | false | yes | no | y | n] \<new channel ID\> "\<reason\>"**
 
-    Sets the channel ID of the mod log!
+    If the first choice is set, it will change the mod log to the provided channel
+    If the first choice is anything else, it'll toggle whether the modlog is used or not!
+    "+, true, yes, y" will enable it and "-, false, no, n" will disable it
 
-**!!togglemodlog "\<reason\>"**
+**!!serverlog [set | + | - | true | false | yes | no | y | n] "\<reason\>"**
 
-    Changes whether the mod log is to be used or not!
+    If the first choice is set, will change the server log to the provided channel
+    If the first choice is anything else, it'll toggle whether the server log is used or not!
+    "+, true, yes, y" will enable it and "-, false, no, n" will disable it
 
-**!!toggleserverlog "\<reason\>"**
-
-    Changes whether the server log is to be used or not!
-
-**!!toggleantitwitch "\<reason\>"**
+**!!twitchemotes [+ | - | true | false | yes | no | y | n] "\<reason\>"**
 
     Enables or Disables the removal of Twitch Emotes!
 
-**!!setserverlogid \<new channel ID\> "\<reason\>"**
+**!!dupemessages [+ | - | true | false | yes | no | y | n] "\<reason\>"**
 
-    Sets the channel ID of the server log!
+    Changes whether the bot will remove messages for being similar or the
+    same as other messages
+
+**!!dupeletters [+ | - | true | false | yes | no | y | n] "\<reason\>"**
+
+    Changes whether the bot will remove messages for having duplicate letters or not
+
+**!!ratelimit [+ | - | true | false | yes | no | y | n] "\<reason\>"**
+
+    Changes whether the bot will rate limit people or not!
 
 **!!serverinfo**
 
@@ -158,14 +144,22 @@ That being said, if you have anything to report or want to suggest features, [be
 
     Replies with "PONG!"; Use to test bot's responsiveness
 
-**!!ignore \<channel ID\> "\<reason\>"**
+**!!info**
 
-    Adds the channel ID to the list of ignored channels when outputting to the server log
+    Sends a whole buncha info pertaining to the bot to the chat!
 
-**!!remignore \<channel ID\> "\<reason\>"**
+**!!donate**
 
-    Removes the channel ID from the list of ignored channels when outputting to the 
-    server log
+    Sends info on how to donate towards the developer of this bot!
+
+**!!ignore [ + | - | add | remove ] \<channel ID\> "\<reason\>"**
+
+    Adds or removes the channel ID to the list of ignored channels 
+    when outputting to the server log
+
+**!!rolecolor "\<role name\>" "\#hex color code" "\<reason\>"**
+
+    Changes the color of a role to whatever hexadecimal color code is provided
 
 **!!id**
 
