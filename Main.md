@@ -22,6 +22,7 @@ More specifically, the bot will check a user's join date and determine the type 
 - if there are quotes around an argument, make sure to include them or it'll only take the first word
 - All "<reason>"s are optional
 - When registering, the bot saves your place so you can take your time!
+- Also, all registration will take place in the Private Messages between the bot and yourself
 - Also, using !skip in registration will cause it to skip that current option. 
 - ALSO, using !restart will restart the registration!
 - Do not use the `alertrhino` command unless 100% necessary
