@@ -1,7 +1,7 @@
 # RH1-N0 Documentation
 Welcome! In order to get the bot in your server, you'll either need to head [**HERE**](https://www.carbonitex.net/Discord/bots), find my bot, and paste in the invite link or you need to invite it from a server its already in by either Direct Messaging him the invite link or by using the **!!joinserver** command!
 
-I recommend checking out my [Bot Help Server](https://discord.gg/0iqN3da4zqp39UFP) as he'll always be there ;D
+I recommend checking out my [Bot Help Server](https://discord.gg/0iqN3da4zqsZhpZb) as he'll always be there ;D
 
 ##What is this?
 This is a multi server and multi purpose automatic moderation bot that will help you keep a clean chat whether you're on desktop or mobile, at home watching chat or out and about! The bot is smart enough to prevent spam without hindering normal discussion and also allowing the filtering of words from the chat, keeping things SFW and link spam free. 
@@ -31,7 +31,7 @@ More specifically, the bot will check a user's join date and determine the type 
 - During the registration, you need to send the word "banana" to the bot in a dm and nothing more to continue
 - Failure to follow the instructions written here **WILL** result in the bot behaving in unintended way and possibly doing unwanted things
 
-That being said, if you have anything to report or want to suggest features, [be sure to pop on by to my Discord server!](https://discord.gg/0iqN3da4zqp39UFP)
+That being said, if you have anything to report or want to suggest features, [be sure to pop on by to my Discord server!](https://discord.gg/0iqN3da4zqsZhpZb)
 
 ## Commands
 
