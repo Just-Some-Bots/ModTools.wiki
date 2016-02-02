@@ -1,6 +1,14 @@
 ## Commandlist
 
-**Read First:** The characters:`< > [ ]` are **PLACEHOLDERS**. **DO NOT** use them when issuing commands! However commands that use quotes **have** to have them, otherwise they will **not** work.
+**Read First:** 
+- The characters:`< > [ ]` are **PLACEHOLDERS**. **DO NOT** use them when issuing commands! However commands that use quotes **have** to have them, otherwise they will **not** work.
+- All commands using a Username will work with more than one username as well
+- Do not include actual \< \> signs in your commands
+- if there are quotes around an argument, make sure to include them or it'll only take the first word
+- All "\<reason\>"s are optional
+- Do not use the `alertrhino` command unless 100% necessary
+- Using !skip in registration will cause it to skip that current option. 
+- Using !restart will restart the registration!
 
 **`!!joinserver [Server Link]`**
 
