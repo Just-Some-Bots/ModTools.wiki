@@ -102,7 +102,7 @@
      To toggle the mod log on use one of these: `+, true, yes, y.` 
      To toggle the mod log off use one of these: `-, false, no, n.`
 
-**`!!serverlog [set | + | - | true | false | yes | no | y | n] "\<reason\>"`**
+**`!!serverlog [set | + | - | true | false | yes | no | y | n] \<new channel ID\> "\<reason\>"`**
 
      Use set to change the server log to a provided channel. If the first choice is set, it will change the server log to the specified channel. 
      To toggle the server log on use one of these: `+, true, yes, y.` 
