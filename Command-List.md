@@ -24,7 +24,7 @@
 
 **`!!mute @UserName [ + | add ] \<time\> "\<reason\>"`**
 
-     Mutes the user indefinitely, unless a time is specified. If a time is specified it will only mute them until that amount of time is up.
+     Mutes the user indefinitely, unless a time is specified. If a time (in seconds) is specified it will only mute them until that amount of time is up.
 
 **`!!mute @UserName [ - | remove ] "\<reason\>"`**
 
