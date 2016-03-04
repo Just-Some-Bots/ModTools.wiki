@@ -21,7 +21,7 @@ More specifically, the bot will check a user's join date and determine the type 
 - All registration will take place in the Private Messages between the bot and yourself.
 - The bot needs all the permissions. Failure to do so will result in errors being printed in chat.
 - If there is a catastrophic error and the bot needs to be restarted, a message to all servers detailing this will be sent to the general channels.
-- During the registration, you need to send the word "banana" to the bot in a dm and nothing more to continue.
+- During the registration, you need to send the word "trumpet" to the bot in a dm and nothing more to continue.
 - Failure to follow the instructions written here **WILL** result in the bot behaving in unintended way and possibly doing unwanted things.
 
 That being said, if you have anything to report or want to suggest features, [be sure to pop on by to my Discord server!](http://discord.me/rhinohelp)
