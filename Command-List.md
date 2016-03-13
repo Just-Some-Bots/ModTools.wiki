@@ -9,6 +9,7 @@
 - Do not use the `alertrhino` command unless 100% necessary
 - Using !skip in registration will cause it to skip that current option. 
 - Using !restart will restart the registration!
+- Modlog and Serverlog are disabled by default, you need to enable them after you set the channels.
 
 **`!!joinserver [Server Link]`**
 
