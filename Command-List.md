@@ -81,7 +81,8 @@
 
 **`!!settokens <number> "<reason>"`**
 
-     Sets the number of tokens a user has to spend in a reset period - See: https://github.com/SexualRhinoceros/ModTools/wiki/FAQ#q-tokens
+     Sets the number of tokens a user has to spend in a reset period
+     See: https://github.com/SexualRhinoceros/ModTools/wiki/FAQ#q-tokens
 
 **`!!settokenreset <time in seconds> "<reason>"`**
 
