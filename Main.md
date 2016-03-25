@@ -36,6 +36,6 @@ I decided my next project should be something that is heavily needed by me and m
 
 [Rhino's Twitter](https://twitter.com/SexualRhino_)
 
-[Rhino's Twitch](www.twitch.tv/s3xualrhinoceros)
+[Rhino's Twitch](http://www.twitch.tv/s3xualrhinoceros)
 
 [Donate to the "Save a Sexual Rhinoceros" fund!](https://www.patreon.com/user?u=2693506)
