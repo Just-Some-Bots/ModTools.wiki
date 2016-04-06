@@ -159,3 +159,8 @@
 **`!!id`**
 
      Allows the user to figure out their ID.
+
+**`!!userinfo <name>`**
+
+     Provides information about the specified user such as: 
+     Current name, past names, discriminator, ID, account creation date, server join date, number of bans, number of infractions, avatar, and the number of servers shared with Rhino.
