@@ -9,6 +9,10 @@ For regular filtering, the reset time is only bumped to the max if the user exce
 
 If that didn't help I can do more explanation on the actual discord! :D
 
+### Q: What if I mess up during registration? Can I reregister?
+
+No! Why would you want to reregister? There are commands to change every value set during registration so you can change everything that you want manually!
+
 ### Q: Can I really just invite it my server and set it up and it'll work?
 
 YES!!!
