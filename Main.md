@@ -1,7 +1,7 @@
 # RH1-N0 Documentation
 Welcome! In order to get the bot in your server, you'll need to make sure you have the "Manage Server" permissions on your server! Next, go to [THIS URL](https://discordapp.com/oauth2/authorize?&client_id=170242612425392128&scope=bot&permissions=66321471) where you'll be able to add him to the selected server. If you don't have the "Manage Server" permission, ask someone on the server who does to invite him! Make sure you don't remove **ANY** permissions listed or RH1 will not work properly on the server!
 
-I recommend checking out my [Bot Help Server](http://discord.me/rhinohelp) as he'll always be there ;D
+I recommend checking out my [Bot Help Server](http://discord.me/rhinohelp) as well as thats where you're best going to get help with any issues!
 
 ##What is this?
 This is a multi server and multi purpose automatic moderation bot that will help you keep a clean chat whether you're on desktop or mobile, at home watching chat or out and about! The bot is smart enough to prevent spam without hindering normal discussion and also allowing the filtering of words from the chat, keeping things SFW and link spam free. 
