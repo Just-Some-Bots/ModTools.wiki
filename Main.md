@@ -1,5 +1,5 @@
 # RH1-N0 Documentation
-Welcome! In order to get the bot in your server, you'll either need to head [**HERE**](https://www.carbonitex.net/Discord/bots), find my bot, and paste in the invite link or you need to invite it from a server its already in by either Direct Messaging him the invite link or by using the **!!joinserver** command!
+Welcome! In order to get the bot in your server, you'll need to make sure you have the "Manage Server" permissions on your server! Next, go to [THIS URL](https://discordapp.com/oauth2/authorize?&client_id=170242612425392128&scope=bot&permissions=66321471) where you'll be able to add him to the selected server. If you don't have the "Manage Server" permission, ask someone on the server who does to invite him! Make sure you don't remove **ANY** permissions listed or RH1 will not work properly on the server!
 
 I recommend checking out my [Bot Help Server](http://discord.me/rhinohelp) as he'll always be there ;D
 
