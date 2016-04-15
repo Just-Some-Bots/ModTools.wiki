@@ -7,10 +7,10 @@ Tokens are the number of messages a user can send in a time period. It's like ha
 For strict filtering, the reset time is bumped to the max amount every time a user sends a message aka "spends a token".
 For regular filtering, the reset time is only bumped to the max if the user exceeds their allowed messages or "allowed tokens" for the time frame set by the server moderation team. 
 
-**In other words**
+**In other words...**
 * Tokens = Messages
 * Token Reset Time = Sets the time frame in which a user can spend their tokens until they become rate limited
-* Tokens allowed = Sets the number of tokens a is allowed to spend with in the given time
+* Tokens allowed = Sets the number of tokens the user is allowed to spend within the given time
 
 *Example (during set up):*
 
