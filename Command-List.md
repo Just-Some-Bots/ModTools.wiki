@@ -61,7 +61,7 @@
 
 **`!!modlist [ + | - | add | remove ] @UserName *OR* "<role name>" "<reason>"`**
 
-     Removes the user or role to the list of people allow'd to use my commands!
+     Removes the user or role to the list of people allowed to use my commands!
 
 **`!!blacklist [ + | add ] "<string>" "<reason>"`**
 
