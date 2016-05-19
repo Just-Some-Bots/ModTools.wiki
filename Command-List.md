@@ -39,13 +39,13 @@
 
      Removes the role from the user specified.
 
-**`!!ban [ + | add ] @UserName "<reason>"`**
+**`!!ban [ + | - | add | remove ] @UserName "<reason>"`**
 
-     Bans the user from the server and remove 7 days worth of their messages.
+     Bans or unbans the user(s) from the server.
 
-**`!!ban [ - | remove ] @UserName "<reason>"`**
+**`!!softban @UserName "<reason>"`**
 
-     Unbans the user specified.
+     Bans then unbans the user from the server and deletes the users messages.
 
 **`!!whitelist [ + | add ] @UserName *OR* "<role name>" "<reason>"`**
 
@@ -55,13 +55,9 @@
 
      Removes the user or role to the whitelist so the filters will apply to them.
 
-**`!!modlist [ + | add ] @UserName *OR* "<role name>" "<reason>"`**
-
-     Adds the user or role to the list of people allow'd to use my commands!
-
 **`!!modlist [ + | - | add | remove ] @UserName *OR* "<role name>" "<reason>"`**
 
-     Removes the user or role to the list of people allowed to use my commands!
+     Adds or removes the user(s) or the role to the list of people I allow to use my commands!
 
 **`!!blacklist [ + | add ] "<string>" "<reason>"`**
 
@@ -164,3 +160,15 @@
 
      Provides information about the specified user such as: 
      Current name, past names, discriminator, ID, account creation date, server join date, number of bans, number of infractions, avatar, and the number of servers shared with Rhino.
+
+**`!!nick "<nickname>" "<reason>"`**
+
+     Sets the nickname for RH1 on the server.
+
+**`!!setnick @Username *OR* "<role name>" "<nickname>"`**
+
+     Sets the nickname for the user on the server
+
+**`!!clearnick @Username *OR* "<role name>"`**
+
+     Clears the nickname of the user
