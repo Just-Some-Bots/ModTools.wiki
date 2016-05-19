@@ -31,13 +31,9 @@
 
      Un-mutes from the user specified.
 
-**`!!role @UserName [ + | add ] "<role name>" "<reason>"`**
+**`!!role [ + | - | add | remove ] @UserName "<role name>" "<reason>"`**
 
-     Assigns the user the role specifed.
-
-**`!!role @UserName [ - | remove ] "<role name>" "<reason>"`**
-
-     Removes the role from the user specified.
+     Adds or removes the role to the user(s) defined.
 
 **`!!ban [ + | - | add | remove ] @UserName "<reason>"`**
 
@@ -47,25 +43,17 @@
 
      Bans then unbans the user from the server and deletes the users messages.
 
-**`!!whitelist [ + | add ] @UserName *OR* "<role name>" "<reason>"`**
+**`!!whitelist [ + | - | add | remove ] @UserName *OR* "<role name>" "<reason>"`**
 
-     Adds the user or role to the whitelist so they're ignored by the filters.
-
-**`!!whitelist [ - | remove ] @UserName *OR* "<role name>" "<reason>"`**
-
-     Removes the user or role to the whitelist so the filters will apply to them.
+     Adds or removes the user(s) or the role to the whitelist so they're ignored by the filters.
 
 **`!!modlist [ + | - | add | remove ] @UserName *OR* "<role name>" "<reason>"`**
 
-     Adds or removes the user(s) or the role to the list of people I allow to use my commands!
+     Adds or removes the user(s) or the role to the list of people I allow to use my commands.
 
-**`!!blacklist [ + | add ] "<string>" "<reason>"`**
+**`!!blacklist [ + | - | add | remove ] "<string>" "<reason>"`**
 
-     Adds the specified word or words (string) to the blacklist!
-
-**`!!blacklist [ - | remove ] "<string>" "<reason>"`**
-
-     Removes the specified word / words (string) from the blacklist!
+     Adds or removes the specified word / words (string) to the blacklist.
 
 **`!!kick @Username "<reason>"`**
 
