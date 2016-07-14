@@ -35,9 +35,13 @@
 
      Adds or removes the role to the user(s) defined.
 
-**`!!ban [ + | - | add | remove ] @UserName "<reason>"`**
+**`!!ban @UserName "<reason>"`**
 
-     Bans or unbans the user(s) from the server.
+     Bans the user(s) from the server.
+
+**`!!unban @UserName "<reason>"`**
+
+     Unbans the user(s) from the server.
 
 **`!!softban @UserName "<reason>"`**
 
