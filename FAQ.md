@@ -42,3 +42,7 @@ YES!!!
 ### Q: What language is it coded in?
 
 Python! I host the source code in the dev branch of this repo though I'm not officially supporting it in any way so don't come to me for help if you don't understand what's going on or how to set it up correctly!
+
+### Q: My muted role isn't working!
+
+Go to [this link](http://imgur.com/a/KZNfu) and follow the guide 
