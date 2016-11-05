@@ -17,6 +17,7 @@ More specifically, the bot will check a user's join date and determine the type 
 - It is not a catch all end all for spammers and trolls. I try my best to stay ahead but someone will always be able to get past filters.
 
 ##General Notes
+- RH1 has recently been changed, he no longer supports servers with less than 100 members in their server! Sorry to anyone this negatively affects! (19th Oct 2016)
 - When registering, the bot saves your place so you can take your time!
 - All registration will take place in the Private Messages between the bot and yourself.
 - The bot needs all the permissions. Failure to do so will result in errors being printed in chat.
