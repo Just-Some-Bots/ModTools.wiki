@@ -35,7 +35,7 @@ If that didn't help I can do more explanation on the actual discord! :D
 
 No! Why would you want to re-register? There are commands to change every value set during registration so you can change everything that you want manually!
 
-### Q: Can I really just invite it my server and set it up and it'll work?
+### Q: Can I really just invite it to my server and set it up and it'll work?
 
 YES!!!
 
