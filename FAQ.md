@@ -14,16 +14,16 @@ For regular filtering, the reset time is only bumped to the max if the user exce
 
 *Example (during set up):*
 
->   RH1-N0: Next up is token reset time in seconds  
+>   CloudKid: Next up is token reset time in seconds  
 >>             example input: 5  
 
 >   You:    5  
->   RH1-N0: Okay, got it. Added 5 as the Token Reset Time! 
+>   CloudKid: Okay, got it. Added 5 as the Token Reset Time! 
 >           Next up is the number of tokens given to a user   
 >>             example input: 5  
 
 >   You:    2  
->   RH1-N0: Okay, got it. Added 2 as the number of user given tokens per reset period!
+>   CloudKid: Okay, got it. Added 2 as the number of user given tokens per reset period!
 
 
 ***This means that a user is allowed to only send 2 messages every 5 seconds before they become rate limited.***
