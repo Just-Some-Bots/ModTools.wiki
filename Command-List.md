@@ -11,9 +11,9 @@
 - Using !restart will restart the registration!
 - Modlog and Serverlog are disabled by default, you need to enable them after you set the channels.
 
-**`!!joinserver [Server Link]`**
+**`!!joinserver`**
 
-    Brings the bot to your server.
+    Gives the bot invite URL.
 
 **`!!register`**
 
